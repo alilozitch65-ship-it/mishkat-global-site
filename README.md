@@ -38,3 +38,12 @@ The site includes an "About the Developer" section and clickable Facebook/email 
 ## About the developer — V9
 - Updated profile: Dr. Sabir Kachouche, university professor, researcher, innovator and developer of MISHKAT GLOBAL.
 - Added Arabic and French biography copy while preserving Facebook and email links.
+
+
+## معرض الصور الإعلانية
+أُضيف قسم «معرض مشكاة الإعلاني» إلى الصفحة الرئيسية، ويعرض ثلاث صور إعلانية كاملة مع روابط لفتح كل صورة بالحجم الأصلي:
+- `promo-smart-companion.webp`
+- `promo-comprehensive-muezzin.webp`
+- `promo-meaningful-gift.webp`
+
+عند النشر على GitHub Pages، ارفع هذه الملفات الثلاثة إلى جذر المستودع مع ملف `index.html` المحدّث.

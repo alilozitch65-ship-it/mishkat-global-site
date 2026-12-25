@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#123b32">
   <link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
-  <meta name="description" content="موقع MISHKAT GLOBAL الرسمي: صورة الجهاز الحقيقية، دليل الاستخدام، مزايا الجهاز، حلول المشكلات، الفيديوهات والتحديثات." />
+  <meta name="description" content="موقع MISHKAT GLOBAL الرسمي: صورة الجهاز الحقيقية، معرض الصور الإعلانية، دليل الاستخدام، حلول المشكلات، الفيديوهات والتحديثات." />
   <meta property="og:title" content="مشكاة | جهاز الأذان الذكي MISHKAT GLOBAL" />
   <meta property="og:description" content="تعرف على جهاز مشكاة، دليل الإعداد والاستخدام، الفيديوهات ومركز الدعم." />
   <meta property="og:image" content="mishkat-device.webp" />
@@ -76,10 +76,20 @@
     .fr-note{margin-top:13px;padding:12px 14px;background:#fff7e8;border:1px solid #efdfb8;color:#73551f;border-radius:12px;font-size:13px}
     .lang-link{border:1px solid #d4dfd5;border-radius:999px;padding:6px 12px;color:var(--green);font-weight:800;font-size:13px;white-space:nowrap}
     .lang-link:hover{background:var(--mint)}
+    .promo-gallery{background:linear-gradient(180deg,#fbfaf6,#f2f5ef)}
+    .promo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+    .promo-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:0 10px 28px rgba(17,48,37,.07);transition:transform .2s,box-shadow .2s}
+    .promo-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(17,48,37,.11)}
+    .promo-card a{display:block;border-radius:13px;overflow:hidden;background:#f6f6f2}
+    .promo-card img{display:block;width:100%;height:auto;object-fit:contain;transition:transform .25s}
+    .promo-card a:hover img{transform:scale(1.015)}
+    .promo-card h3{margin:13px 5px 5px;color:var(--green);font-size:18px}
+    .promo-card p{margin:0 5px 7px;color:var(--muted);font-size:13px}
+    .promo-card .view-poster{display:inline-flex;margin:5px;color:var(--green2);font-size:12px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
     @media(max-width:900px){.fr-steps{grid-template-columns:repeat(2,1fr)}.navlinks a:nth-child(3),.navlinks a:nth-child(5){display:none}}
     @media(max-width:640px){.brand-logo{width:40px;height:52px}.brand-name{font-size:15px}.fr-steps,.fr-steps.three{grid-template-columns:1fr}.fr-guides .fr-card{padding:11px}}
     @media(max-width:900px){.navlinks{gap:12px}.navlinks a:nth-child(3),.navlinks a:nth-child(5){display:none}.hero-grid{gap:20px}.features,.issues,.video-grid{grid-template-columns:repeat(2,1fr)}.guide-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:640px){.developer-card{grid-template-columns:1fr;text-align:center}.developer-avatar{margin:auto}.developer-links{justify-content:center}.android-install-guide{padding:11px}.android-steps{grid-template-columns:1fr}.android-install-guide h3{font-size:18px}#device-overview .container{grid-template-columns:1fr!important;gap:16px!important}#device-overview img{max-width:320px!important}.container{width:min(100% - 28px,560px)}.nav{height:66px}.brand{font-size:21px}.navlinks{display:none}.nav-cta{padding:9px 12px;font-size:12px}.hero{padding:46px 0 34px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:39px}.hero p{font-size:16px}.device-scene{min-height:280px;padding:0}.device-photo{width:min(100%,460px);border-radius:18px}.device-photo figcaption{font-size:11px;padding:8px 10px}.floating.one{right:0;top:15px}.floating.two{bottom:18px;left:0}section{padding:57px 0}.features,.issues,.video-grid,.update-layout,.support-grid{grid-template-columns:1fr}.guide-grid{grid-template-columns:1fr 1fr}.step{padding:15px}.section-head{margin-bottom:27px}.footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:640px){.developer-card{grid-template-columns:1fr;text-align:center}.developer-avatar{margin:auto}.developer-links{justify-content:center}.android-install-guide{padding:11px}.android-steps{grid-template-columns:1fr}.android-install-guide h3{font-size:18px}#device-overview .container{grid-template-columns:1fr!important;gap:16px!important}#device-overview img{max-width:320px!important}.container{width:min(100% - 28px,560px)}.nav{height:66px}.brand{font-size:21px}.navlinks{display:none}.nav-cta{padding:9px 12px;font-size:12px}.hero{padding:46px 0 34px}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:39px}.hero p{font-size:16px}.device-scene{min-height:280px;padding:0}.device-photo{width:min(100%,460px);border-radius:18px}.device-photo figcaption{font-size:11px;padding:8px 10px}.floating.one{right:0;top:15px}.floating.two{bottom:18px;left:0}section{padding:57px 0}.features,.issues,.video-grid,.update-layout,.support-grid,.promo-grid{grid-template-columns:1fr}.guide-grid{grid-template-columns:1fr 1fr}.step{padding:15px}.section-head{margin-bottom:27px}.footer-inner{align-items:flex-start;flex-direction:column}}
   </style>
 </head>
 <body>
@@ -90,7 +100,7 @@
       <span class="brand-name">MISHKAT<br>GLOBAL</span>
     </a>
     <nav class="navlinks" aria-label="القائمة الرئيسية">
-      <a href="#features">المزايا</a><a href="#guide">دليل الاستخدام</a><a href="#help">حل المشكلات</a><a href="#videos">الفيديوهات</a><a href="#updates">التحديثات</a><a href="#developer">عن المطوّر</a>
+      <a href="#features">المزايا</a><a href="#gallery">معرض مشكاة</a><a href="#guide">دليل الاستخدام</a><a href="#help">حل المشكلات</a><a href="#videos">الفيديوهات</a><a href="#updates">التحديثات</a><a href="#developer">عن المطوّر</a>
     </nav>
     <div style="display:flex;align-items:center;gap:9px"><a class="lang-link" href="#guides-fr" lang="fr" dir="ltr">FR</a><a class="nav-cta" href="#help">مركز المساعدة</a></div>
   </div>
@@ -131,6 +141,42 @@
         <article class="feature"><div class="feature-icon">⌁</div><h3>إعداد Wi‑Fi</h3><p>إعداد الاتصال بالشبكة من خلال واجهة الجهاز، مع خيارات تسهّل عملية الإعداد الأولي.</p></article>
         <article class="feature"><div class="feature-icon">🔊</div><h3>تحكم مستقل في الصوت</h3><p>تخصيص مستوى صوت الأذان لكل صلاة بصورة مستقلة في النسخ التي تتضمن هذه الميزة.</p></article>
         <article class="feature"><div class="feature-icon">↻</div><h3>التحديث عبر الإنترنت</h3><p>التحقق من توفر تحديثات البرنامج وتثبيتها عبر نظام OTA عند نشر إصدار رسمي متوافق.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-gallery" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-kicker">MISHKAT GLOBAL · GALLERY</div>
+        <h2>معرض مشكاة الإعلاني</h2>
+        <p>تعرّف على فكرة مشكاة ومزاياه واستخداماته من خلال الصور الإعلانية الرسمية. اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+      </div>
+      <div class="promo-grid">
+        <article class="promo-card">
+          <a href="promo-smart-companion.webp" target="_blank" rel="noopener noreferrer" aria-label="فتح صورة رفيقك للعبادة والتحكم الذكي بالحجم الكامل">
+            <img src="promo-smart-companion.webp" alt="صورة إعلانية لمشكاة بوصفه رفيقًا للعبادة والتحكم الذكي، مع الجهاز والهاتف والحاسوب" loading="lazy">
+          </a>
+          <h3>رفيقك للعبادة والتحكم الذكي</h3>
+          <p>استعراض لتجربة مشكاة المتصلة والتحكم عبر الهاتف والحاسوب.</p>
+          <a class="view-poster" href="promo-smart-companion.webp" target="_blank" rel="noopener noreferrer">عرض الصورة كاملة ↗</a>
+        </article>
+        <article class="promo-card">
+          <a href="promo-comprehensive-muezzin.webp" target="_blank" rel="noopener noreferrer" aria-label="فتح صورة المؤذن الذكي الشامل بالحجم الكامل">
+            <img src="promo-comprehensive-muezzin.webp" alt="ملصق إعلاني لمشكاة العالمية المؤذن الذكي الشامل ومزاياه" loading="lazy">
+          </a>
+          <h3>المؤذن الذكي الشامل</h3>
+          <p>مواقيت الصلاة والأذان والقرآن الكريم والإذاعات والأذكار والتحكم عن بُعد والتحديثات عبر الإنترنت.</p>
+          <a class="view-poster" href="promo-comprehensive-muezzin.webp" target="_blank" rel="noopener noreferrer">عرض الصورة كاملة ↗</a>
+        </article>
+        <article class="promo-card">
+          <a href="promo-meaningful-gift.webp" target="_blank" rel="noopener noreferrer" aria-label="فتح صورة مشكاة هدية مناسبة وذات قيمة بالحجم الكامل">
+            <img src="promo-meaningful-gift.webp" alt="ملصق إعلاني يوضح مشكاة كهدية مناسبة للوالدين وكبار السن والأقارب والأصدقاء والمنزل" loading="lazy">
+          </a>
+          <h3>هدية مناسبة وذات قيمة</h3>
+          <p>أفكار لاستخدام مشكاة في المنزل والمكتب والمتجر، وكهدية للأهل والأصدقاء.</p>
+          <a class="view-poster" href="promo-meaningful-gift.webp" target="_blank" rel="noopener noreferrer">عرض الصورة كاملة ↗</a>
+        </article>
       </div>
     </div>
   </section>
