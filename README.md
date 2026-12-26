@@ -1,49 +1,25 @@
-# MISHKAT GLOBAL — الموقع الرسمي (نسخة عربية وفرنسية) — V9
+# MISHKAT GLOBAL – Official Website (V11)
 
-موقع ثابت ومتجاوب لجهاز MISHKAT GLOBAL، يضم واجهة عربية وأدلة مصححة بالعربية والفرنسية.
+Bilingual Arabic/French static website for the MISHKAT GLOBAL smart Adhan device.
 
-الإصدار: V9 — تحديث نبذة المطوّر وإبراز صفته الأكاديمية والبحثية والابتكارية.
+## Contents
+- Product overview and feature highlights
+- Advertising gallery with full-size image links
+- Arabic/French quick setup guides
+- Android installation troubleshooting guides in Arabic/French
+- Searchable troubleshooting center
+- Embedded YouTube tutorials
+- Firmware update information (V21.5.8.33)
+- FAQ and developer profile/contact
 
-## محتويات الحزمة
-- `index.html` — الصفحة الرئيسية، المزايا، دليل الإعداد العربي، مركز المساعدة، فيديوهات YouTube، التحديثات والأسئلة الشائعة.
-- `mishkat-logo.webp` — شعار مشكاة المرسل، مستخدم في ترويسة الموقع.
-- `favicon.png` — أيقونة المتصفح المستخرجة من شعار مشكاة.
-- `mishkat-device.webp` — صورة الجهاز الحقيقية.
-- `guide-setup-ar.webp` — دليل الإعداد باللغة العربية (الصورة المصححة الأخيرة).
-- `android-install-troubleshooting.webp` — دليل حل مشكلات تثبيت التطبيق باللغة العربية.
-- `guide-setup-fr.webp` — دليل الإعداد والاستخدام السريع باللغة الفرنسية (الصورة المصححة الأخيرة).
-- `android-install-troubleshooting-fr.webp` — دليل حل مشكلات التثبيت باللغة الفرنسية.
+## Local preview
+Open `index.html` in a browser. Tailwind CSS and Google Fonts are loaded from their CDNs, so an internet connection is required for those visual assets.
 
-## المعاينة
-افتح `index.html` في متصفح حديث. يوجد رابط `FR` في شريط التنقل يقود مباشرة إلى قسمي الدليل وحل المشكلات بالفرنسية.
+## GitHub Pages deployment
+Upload **all files in this folder** to the root of the existing `mishkat-global-site` repository, replacing files with matching names. Keep the repository name, `main` branch, and `/(root)` Pages setting unchanged to preserve the website URL.
 
-## النشر على GitHub Pages
-ارفع **جميع محتويات هذا المجلد** إلى جذر المستودع، مع الحفاظ على أسماء الصور كما هي. لا ترفع `index.html` منفردًا لأن الصفحة تعتمد على ملفات الصور المرافقة.
+## Inquiry form
+The inquiry form opens the visitor's default email application with a prefilled message addressed to `kachouchesabir@gmail.com`. It does not submit data to a server or store visitors' personal information.
 
-## قبل النشر العام
-- استبدل حقول الدعم التجريبية برقم واتساب وبريد إلكتروني رسميين.
-- أضف رابط قناة YouTube الرسمية إن رغبت.
-- تحقّق من أن روابط تنزيل التطبيق التي ستضاف لاحقًا تقود إلى مصدر رسمي موثوق.
-
-
-## Developer contact
-
-- Developer: Sabir Kachouche (صابر قشوش)
-- Facebook: https://www.facebook.com/sabir.kachou?locale=ar_AR
-- Email: kachouchesabir@gmail.com
-
-The site includes an "About the Developer" section and clickable Facebook/email contact links.
-
-
-## About the developer — V9
-- Updated profile: Dr. Sabir Kachouche, university professor, researcher, innovator and developer of MISHKAT GLOBAL.
-- Added Arabic and French biography copy while preserving Facebook and email links.
-
-
-## معرض الصور الإعلانية
-أُضيف قسم «معرض مشكاة الإعلاني» إلى الصفحة الرئيسية، ويعرض ثلاث صور إعلانية كاملة مع روابط لفتح كل صورة بالحجم الأصلي:
-- `promo-smart-companion.webp`
-- `promo-comprehensive-muezzin.webp`
-- `promo-meaningful-gift.webp`
-
-عند النشر على GitHub Pages، ارفع هذه الملفات الثلاثة إلى جذر المستودع مع ملف `index.html` المحدّث.
+## Safety note
+The Android support section advises users to install APK files only from a verified official Mishkat source and not to bypass Google Play Protect warnings when the file origin cannot be verified.
